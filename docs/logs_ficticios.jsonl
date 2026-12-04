@@ -1,0 +1,6 @@
+{"evento_id":"TEST-001","codigo":"PIX-200","status":"SUCESSO"}
+{"evento_id":"TEST-002","codigo":"PIX-001","status":"REJEITADO"}
+{"evento_id":"TEST-003","codigo":"PIX-002","status":"REJEITADO"}
+{"evento_id":"TEST-004","codigo":"PIX-003","status":"DUPLICADA"}
+{"evento_id":"TEST-005","codigo":"PIX-004","status":"REJEITADO"}
+{"evento_id":"TEST-006","codigo":"PIX-001","status":"REJEITADO"}
